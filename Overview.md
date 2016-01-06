@@ -1,3 +1,6 @@
-## Smart-proxy diagram
+### Defenition
+    
+    
+### Smart-proxy diagram
 
 ![smart-proxy](SmartProxy.png)
