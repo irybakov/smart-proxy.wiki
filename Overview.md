@@ -3,4 +3,4 @@
     
 ### Smart-proxy diagram
 
-![smart-proxy](SmartProxy.png)
+![smart-proxy](images/SmartProxy.png)
