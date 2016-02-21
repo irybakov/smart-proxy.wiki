@@ -15,6 +15,6 @@ So, to proof the concept we will create two microServices to handle Ping & Echo 
  * [async-api](https://github.com/irybakov/async-api) - Async ReSTful API
  * [async-stub](https://github.com/irybakov/async-stub) - Async Ping & Echo Service
 
-### Smart-proxy diagram
+#### Smart-proxy diagram
 
 ![smart-proxy](images/SmartProxy.png)
