@@ -2,7 +2,7 @@
     
  * need to build scalable & resilient architecture.
 
- * want to avoid any blocking to archive best performance.
+ * want to avoid any blocking to achieve best performance.
     
 ### Smart-proxy diagram
 
