@@ -1,6 +1,8 @@
-### Defenition
+### Problem definition
     
-    Request-Response with Rabbit MQ
+ * need to build scalable & resilient architecture.
+
+ * want to avoid any blocking to archive best performance.
     
 ### Smart-proxy diagram
 
